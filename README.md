@@ -1,22 +1,14 @@
-# Веб-приложение операционного учёта креперии
+# Bilig OS · ЛР4 · REST API
 
-Лабораторные работы по курсу «Разработка веб-приложений», МГТУ им. Н.Э. Баумана, ИБМ3-54Б, Рак А.К.
+Рак Андрей Кириллович, ИБМ3-54Б. [Отчёт](lab4-creperie-api/ЛР4_Рак_ИБМ3-54Б.pdf) · [Postman](lab4-creperie-api/Bilig_OS_crepes.postman_collection.json)
 
-Тема: **веб-приложение операционного учёта креперии — меню с технологическими картами блюд**.
-ЛР1–2 оформлены по образцу сайта креперии [Breizh Café](https://www.breizhcafe.com); ЛР3–4 — собственная палитра «Bilig OS» поверх Bootstrap.
+Из корня ветки на Linux с Node.js 24 выполни
 
-| Папка | Работа | Ветка |
-| --- | --- | --- |
-| `lab1-creperie-calc` | ЛР1. Калькулятор: вёрстка на HTML и CSS | `lab1-creperie-calc-html-css` |
-| `lab2-creperie-calc` | ЛР2. Калькулятор: функции на JavaScript, операция «Цена» по себестоимости | `lab2-creperie-calc-js` |
-| `lab3-creperie-tech-cards` | ЛР3. Меню и техкарты на Bootstrap: mock-коллекция, фильтр, копирование и удаление позиций | `lab3-creperie-tech-cards` |
-| `lab4-creperie-vk-chats` | ЛР4. Чаты точки через VK API (XMLHttpRequest), фильтр `filter` | `lab4-creperie-vk-chats` |
-| `lab5-creperie-api` | ЛР5. REST API меню креперии на Node.js (Express): JSON-файл, 5 методов, коллекция Postman | `lab5-creperie-api` |
-| `report` | Расчётно-пояснительная записка (общая на все работы) | — |
+```bash
+cd lab4-creperie-api
+npm ci
+npm test
+npm start
+```
 
-## Запуск
-
-- ЛР1–2: открыть `calculator.html` в браузере (для ЛР2 — через Live Server).
-- ЛР3–4: `npm install` в папке работы, затем `index.html` через Live Server (модули `type="module"` не работают при открытии файла напрямую).
-- ЛР5: `npm install`, затем `npm run dev` в `lab5-creperie-api` — API на http://localhost:3000/crepes; запросы — `Bilig_OS_crepes.postman_collection.json` (импорт в Postman).
-- ЛР4: скопировать `modules/consts.example.js` в `modules/consts.js` и вписать ключ доступа сообщества (право «сообщения сообщества»). Файл с ключом в репозиторий не попадает. VK API не отдаёт заголовок CORS, поэтому локально нужен браузер с расширением, снимающим CORS-ограничение.
+[Меню](http://localhost:3000/) и [API](http://localhost:3000/crepes) обслуживает Express. В public находится сборка [ЛР6](https://github.com/rakulasi/webchi-labs/tree/lab6-creperie-fetch). Для проверки в Postman выполняй запросы по порядку. Новый id сохраняется после POST. Покажи GET с title, POST, GET по id, PATCH и DELETE. Файл src/data/crepes.json сохраняет изменения. Тесты npm test работают с копией.
