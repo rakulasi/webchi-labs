@@ -1,2 +1,6 @@
 node_modules/
-lab4-creperie-vk-chats/modules/consts.js
+dist/
+.env
+.env.*
+# Включая локальные настройки, оставшиеся после смены ветки.
+*-creperie-vk-chats/modules/consts.js
