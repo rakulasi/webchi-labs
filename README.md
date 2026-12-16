@@ -13,7 +13,7 @@
 | `lab4-creperie-vk-chats` | ЛР4. Чаты точки через VK API (XMLHttpRequest), фильтр `filter` | `lab4-creperie-vk-chats` |
 | `lab5-creperie-api` | ЛР5. REST API меню креперии на Node.js (Express): JSON-файл, 5 методов, коллекция Postman | `lab5-creperie-api` |
 | `lab6-creperie-xhr` | ЛР6. Фронтенд ЛР3 на API ЛР5 через XMLHttpRequest, фильтр по названию, лимит, форма позиции | `lab6-creperie-xhr` |
-| `lab7-creperie-fetch` | ЛР7. Фронтенд меню и техкарт на API ЛР5 через Fetch API, с фильтрами и формой позиции | `lab7-creperie-fetch` |
+| `lab7-creperie-fetch` | ЛР7. Фронтенд меню и техкарт на API ЛР5 через Fetch API, с фильтрами и формой позиции ([отчёт PDF](./lab7-creperie-fetch/ЛР7_Рак_ИБМ3-54Б.pdf)) | `lab7-creperie-fetch` |
 | `report` | Расчётно-пояснительная записка (общая на все работы) | — |
 
 ## Запуск
