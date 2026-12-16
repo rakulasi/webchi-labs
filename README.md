@@ -1,20 +1,13 @@
-# Веб-приложение операционного учёта креперии
+# Bilig OS · дополнительное задание VK API
 
-Лабораторные работы по курсу «Разработка веб-приложений», МГТУ им. Н.Э. Баумана, ИБМ3-54Б, Рак А.К.
+Рак Андрей Кириллович, ИБМ3-54Б. [Отчёт](extra-creperie-vk-chats/Доп_ВК_Рак_ИБМ3-54Б.pdf)
 
-Тема: **веб-приложение операционного учёта креперии — меню с технологическими картами блюд**.
-ЛР1–2 оформлены по образцу сайта креперии [Breizh Café](https://www.breizhcafe.com); ЛР3–4 — собственная палитра «Bilig OS» поверх Bootstrap.
+```bash
+cd extra-creperie-vk-chats
+npm ci
+cp -n modules/consts.example.js modules/consts.js
+git check-ignore modules/consts.js
+python3 -m http.server 5502 --bind 127.0.0.1
+```
 
-| Папка | Работа | Ветка |
-| --- | --- | --- |
-| `lab1-creperie-calc` | ЛР1. Калькулятор: вёрстка на HTML и CSS | `lab1-creperie-calc-html-css` |
-| `lab2-creperie-calc` | ЛР2. Калькулятор: функции на JavaScript, операция «Цена» по себестоимости | `lab2-creperie-calc-js` |
-| `lab3-creperie-tech-cards` | ЛР3. Меню и техкарты на Bootstrap: mock-коллекция, фильтр, копирование и удаление позиций | `lab3-creperie-tech-cards` |
-| `lab4-creperie-vk-chats` | ЛР4. Чаты точки через VK API (XMLHttpRequest), фильтр `filter` | `lab4-creperie-vk-chats` |
-| `report` | Расчётно-пояснительная записка (общая на все работы) | — |
-
-## Запуск
-
-- ЛР1–2: открыть `calculator.html` в браузере (для ЛР2 — через Live Server).
-- ЛР3–4: `npm install` в папке работы, затем `index.html` через Live Server (модули `type="module"` не работают при открытии файла напрямую).
-- ЛР4: скопировать `modules/consts.example.js` в `modules/consts.js` и вписать ключ доступа сообщества (право «сообщения сообщества»). Файл с ключом в репозиторий не попадает. VK API не отдаёт заголовок CORS, поэтому локально нужен браузер с расширением, снимающим CORS-ограничение.
+Заполни только локальный modules/consts.js ключом тестового сообщества с доступом к сообщениям. [Открой чаты](http://127.0.0.1:5502/). Список и фильтр обслуживает messages.getConversations, отдельную беседу — messages.getConversationsById. При ограничении CORS используй изолированный профиль для локального показа. Не публикуй ключ, полные URL запросов и сетевые журналы.
