@@ -23,4 +23,4 @@ python3 -m http.server 5501 --bind 127.0.0.1
 2. Раскрой «Сортировка букв и слов». Введи «Крем Банан». Получится «Аабнн Екмр». Кнопка «Вернуть состав» восстановит строку из названий сырья.
 3. Открой лимонад. Сироп раскладывается на сахар и воду. В американо вложенных групп нет.
 
-[Алгоритмы](hw-creperie/modules/ingredients.js) · [Интерфейс](hw-creperie/components/ingredient-tools.js) · [Разбор для защиты](DEFENSE.md)
+[Алгоритмы](hw-creperie/modules/ingredients.js) · [Интерфейс](hw-creperie/components/ingredient-tools.js)
