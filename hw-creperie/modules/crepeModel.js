@@ -15,9 +15,9 @@ export function showCrepeModel(view) {
 
     const scene = new THREE.Scene()
     const camera = new THREE.PerspectiveCamera(36, 1, 0.1, 50)
-    camera.position.set(1.2, 4.7, 4.5)
+    camera.position.set(1.35, 5.25, 4.52)
     const controls = new OrbitControls(camera, canvas)
-    controls.target.set(0, 0.15, 0)
+    controls.target.set(0, 0.09, 0)
     controls.enablePan = false
     controls.minDistance = 2.6
     controls.maxDistance = 10
@@ -26,9 +26,9 @@ export function showCrepeModel(view) {
     controls.saveState()
     view.querySelector('button').onclick = () => controls.reset()
 
-    const light = new THREE.DirectionalLight(0xfff1de, 2.1)
+    const light = new THREE.DirectionalLight(0xfff4e3, 1.8)
     light.position.set(-4, 6, 3)
-    scene.add(new THREE.HemisphereLight(0xffffff, 0xd5c8b3, 1.65), light)
+    scene.add(new THREE.HemisphereLight(0xffffff, 0xd5c8b3, 1.44), light)
     const draw = () => renderer.render(scene, camera)
     controls.addEventListener('change', draw)
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
@@ -46,6 +46,7 @@ export function showCrepeModel(view) {
         root.traverse(part => {
             if (!part.isMesh) return
             part.geometry.dispose()
+            part.material.map?.dispose()
             part.material.dispose()
         })
     }

@@ -617,10 +617,10 @@ tfoot th {
 .crepe-view {
     position: relative;
     border-radius: 16px;
-    background: radial-gradient(ellipse at 50% 62%, #b8b8ac, var(--paper) 60%);
+    background: radial-gradient(ellipse at 50% 67%, #d2ccbf, var(--paper) 72%);
     margin-bottom: 10px;
 }
-.crepe-view canvas { width: 100%; height: clamp(260px, 30vw, 350px); display: block; }
+.crepe-view canvas { width: 100%; height: clamp(260px, 30vw, 350px); display: block; filter: drop-shadow(0 10px 8px #39260530); }
 .crepe-view span { position: absolute; inset: 44% 10% auto; text-align: center; }
 .crepe-view button { position: absolute; bottom: 12px; right: 12px; }
 .recipe-tags { display: flex; flex-direction: column; gap: 16px; }
