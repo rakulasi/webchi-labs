@@ -29,7 +29,7 @@ npm start
 | 4 · REST API и готовая сборка | [lab4-creperie-api](lab4-creperie-api/) | [lab4-creperie-api](https://github.com/rakulasi/webchi-labs/tree/lab4-creperie-api) |
 | 5 · XMLHttpRequest | [lab5-creperie-xhr](lab5-creperie-xhr/) | [lab5-creperie-xhr](https://github.com/rakulasi/webchi-labs/tree/lab5-creperie-xhr) |
 | 6 · Fetch и Vite | [lab6-creperie-fetch](lab6-creperie-fetch/) | [lab6-creperie-fetch](https://github.com/rakulasi/webchi-labs/tree/lab6-creperie-fetch) |
-| ДЗ · 2.10 и Three.js | [Отчёт](report/ДЗ_Рак_ИБМ3-54Б.pdf) | [hw-creperie](https://github.com/rakulasi/webchi-labs/tree/hw-creperie) |
+| ДЗ · 2.10, 3.4, 3.3 и Three.js | [Отчёт](report/ДЗ_Рак_ИБМ3-54Б.pdf) | [hw-creperie](https://github.com/rakulasi/webchi-labs/tree/hw-creperie) |
 | Дополнительное · VK API | [extra-creperie-vk-chats](extra-creperie-vk-chats/) | [extra-creperie-vk-chats](https://github.com/rakulasi/webchi-labs/tree/extra-creperie-vk-chats) |
 
 Ветки с прежними номерами сохранены для истории. Резерв исходной main — [backup/pre-rip-20261216](https://github.com/rakulasi/webchi-labs/tree/backup/pre-rip-20261216). Исходная реализация Fetch сохранена в [lab7-creperie-fetch](https://github.com/rakulasi/webchi-labs/tree/lab7-creperie-fetch).
@@ -86,7 +86,7 @@ npm test
 python3 -m http.server 5501 --bind 127.0.0.1
 ```
 
-[Открыть ДЗ](http://127.0.0.1:5501/) → «Креп сахар-масло» → «Техкарта». Ниже фото доступны модель и проверка меток. Вариант третьего уровня ожидает согласования.
+[Открыть ДЗ](http://127.0.0.1:5501/) → «Креп сахар-масло» → «Техкарта». Ниже фото доступны 3D-модель, проверка меток и переключатель «Структура / Сырьё». Раскрой блок «Сортировка букв и слов» для 3.4.
 
 ## Дополнительное задание VK
 
