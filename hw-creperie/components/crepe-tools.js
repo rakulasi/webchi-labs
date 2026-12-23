@@ -1,3 +1,4 @@
+import {renderIngredientTools} from './ingredient-tools.js'
 import {countCrepePrefixes} from '../modules/prefixes.js'
 import {showCrepeModel} from '../modules/crepeModel.js'
 
@@ -40,6 +41,7 @@ export class CrepeTools {
         form.addEventListener('submit', event => event.preventDefault())
         form.addEventListener('input', showCount)
         showCount()
+        renderIngredientTools(parent, crepe)
         return showCrepeModel(parent.querySelector('.crepe-view'))
     }
 }

@@ -630,3 +630,21 @@ tfoot th {
 @media (max-width: 900px) {
     .recipe-tools { grid-template-columns: minmax(0, 1fr); padding: 16px; }
 }
+
+.ingredient-tools { margin-bottom: 16px; padding: 24px; gap: 14px; }
+.ingredient-head, .ingredient-view { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.ingredient-head { justify-content: space-between; }
+.ingredient-head h2 { margin: 0; }
+.ingredient-head [aria-pressed=true] { color: white; background: var(--ink); }
+.ingredient-view > div { background: var(--paper); border-radius: 12px; padding: 12px 16px; }
+.ingredient-tools small { display: block; color: var(--muted); }
+.ingredient-tools details { border-top: 1px solid var(--line); padding-top: 16px; }
+.ingredient-tools summary { font-weight: 700; }
+.ingredient-tools label { display: block; margin: 14px 0 8px; }
+.ingredient-tools input { margin-top: 6px; }
+.ingredient-tools output { display: block; overflow-wrap: anywhere; background: var(--paper);
+    border-left: 4px solid var(--accent); padding: 12px; margin: 12px 0; }
+@media (max-width: 600px) {
+    .ingredient-tools { padding: 16px; }
+    .ingredient-view > div { width: 100%; }
+}
